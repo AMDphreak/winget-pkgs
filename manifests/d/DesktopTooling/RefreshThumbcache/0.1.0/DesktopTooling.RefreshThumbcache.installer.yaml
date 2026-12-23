@@ -1,0 +1,14 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DesktopTooling.RefreshThumbcache
+PackageVersion: 0.1.0
+InstallerType: nullsoft
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/Desktop-Tooling/explorer-refresh-thumbcache/releases/download/v0.1.0/RefreshThumbcache-Setup-0.1.0.exe
+    InstallerSha256: D06196D32EFA6B4927F1A1064552DC203B661DAFBE05E83E150A67C8E4F1B40F
+
+ManifestType: installer
+ManifestVersion: 1.28.0

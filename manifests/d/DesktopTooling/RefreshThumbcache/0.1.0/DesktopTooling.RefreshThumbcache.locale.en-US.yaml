@@ -1,0 +1,14 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DesktopTooling.RefreshThumbcache
+PackageVersion: 0.1.0
+PackageLocale: en-US
+Publisher: Desktop-Tooling
+PublisherUrl: https://github.com/Desktop-Tooling/explorer-refresh-thumbcache
+PackageName: Refresh Thumbcache
+PackageUrl: https://github.com/Desktop-Tooling/explorer-refresh-thumbcache
+License: MIT
+ShortDescription: Refresh the Windows Explorer thumbnail and icon cache cleanly.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
