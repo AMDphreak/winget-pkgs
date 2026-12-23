@@ -1,0 +1,17 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DlangSupplemental.Dubx
+PackageVersion: 0.6.0
+InstallerType: zip
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/dlang-supplemental/dubx/releases/download/v0.6.0/dubx-windows-x64-v0.6.0.zip
+    InstallerSha256: 2B462F73425F98F760CA91EB0B7C3D6424B6BEA7D8AA04E910D86EA459B14692
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: dubx.exe
+    PortableCommandAlias: dubx
+ManifestType: installer
+ManifestVersion: 1.28.0

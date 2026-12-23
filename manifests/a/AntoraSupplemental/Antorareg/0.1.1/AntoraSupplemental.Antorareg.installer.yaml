@@ -1,0 +1,15 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AntoraSupplemental.Antorareg
+PackageVersion: 0.1.1
+InstallerType: portable
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/antora-supplemental/antorareg/releases/download/v0.1.1/antorareg-windows-x64.exe
+    InstallerSha256: AD2E6DF82DB85836468CA9FE906BA6C014DCB79B77485A8D3C4C046FE6A88650
+Commands:
+  - antorareg
+ManifestType: installer
+ManifestVersion: 1.28.0

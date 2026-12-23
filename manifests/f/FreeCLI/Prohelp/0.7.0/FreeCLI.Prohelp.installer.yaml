@@ -1,0 +1,15 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: FreeCLI.Prohelp
+PackageVersion: 0.7.0
+InstallerType: portable
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/FreeCLI/prohelp/releases/download/v0.7.0/prohelp-windows.exe
+    InstallerSha256: E8ABDEB56D8465A0707CA38B088156914C6E03B3E792060D641939C53BD987C8
+Commands:
+  - prohelp
+ManifestType: installer
+ManifestVersion: 1.28.0

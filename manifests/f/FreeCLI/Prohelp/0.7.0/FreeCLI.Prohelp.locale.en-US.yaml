@@ -1,0 +1,14 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: FreeCLI.Prohelp
+PackageVersion: 0.7.0
+PackageLocale: en-US
+Publisher: FreeCLI
+PublisherUrl: https://github.com/FreeCLI/prohelp
+PackageName: prohelp
+PackageUrl: https://github.com/FreeCLI/prohelp
+License: MIT
+ShortDescription: FreeCLI conceptual-order CLI help renderer.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

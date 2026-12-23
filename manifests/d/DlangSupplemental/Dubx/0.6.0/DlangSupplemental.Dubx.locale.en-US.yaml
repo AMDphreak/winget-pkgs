@@ -1,0 +1,14 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DlangSupplemental.Dubx
+PackageVersion: 0.6.0
+PackageLocale: en-US
+Publisher: dlang-supplemental
+PublisherUrl: https://github.com/dlang-supplemental/dubx
+PackageName: dubx
+PackageUrl: https://github.com/dlang-supplemental/dubx
+License: MIT
+ShortDescription: Extended CLI workflow helpers for the D DUB package manager.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

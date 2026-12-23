@@ -1,0 +1,17 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DlangSupplemental.DubPublish
+PackageVersion: 0.5.10
+InstallerType: zip
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/dlang-supplemental/dub-publish/releases/download/v0.5.10/dub-publish-windows-x64-v0.5.10.zip
+    InstallerSha256: F71D283BCA6A1B2BB8E82305B1BB02E19393D249C19294B783F120AA942F4B06
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: dub-publish.exe
+    PortableCommandAlias: dub-publish
+ManifestType: installer
+ManifestVersion: 1.28.0

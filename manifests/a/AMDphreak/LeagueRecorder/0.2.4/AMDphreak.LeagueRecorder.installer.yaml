@@ -1,0 +1,14 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: AMDphreak.LeagueRecorder
+PackageVersion: 0.2.4
+InstallerType: nullsoft
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/AMDphreak/league-recorder/releases/download/v0.2.4/LeagueRecorder-0.2.4-windows-x64-setup.exe
+    InstallerSha256: CF0465F6ED81972C1C67D8C44B6D64C7A37D43920219A55F475C00B3C04E051A
+
+ManifestType: installer
+ManifestVersion: 1.28.0
