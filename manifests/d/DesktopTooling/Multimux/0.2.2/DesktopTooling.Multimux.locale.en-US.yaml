@@ -1,0 +1,14 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DesktopTooling.Multimux
+PackageVersion: 0.2.2
+PackageLocale: en-US
+Publisher: Desktop-Tooling
+PublisherUrl: https://github.com/Desktop-Tooling/multimux
+PackageName: Multimux
+PackageUrl: https://github.com/Desktop-Tooling/multimux
+License: MIT
+ShortDescription: Multi-window and multiplexed desktop utility.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

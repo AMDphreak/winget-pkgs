@@ -1,0 +1,14 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DevCentr.GitHubActionsEditor
+PackageVersion: 0.1.0
+InstallerType: nullsoft
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/dev-centr/github-actions-editor/releases/download/v0.1.0/github-actions-editor-0.1.0-windows-x64-setup.exe
+    InstallerSha256: F9EEBDC3A0531E7E1995CF8DC31D51605818284B051CE8167FF9A8A2193892C
+
+ManifestType: installer
+ManifestVersion: 1.28.0

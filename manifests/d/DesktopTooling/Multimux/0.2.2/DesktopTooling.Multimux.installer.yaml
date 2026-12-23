@@ -1,0 +1,14 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DesktopTooling.Multimux
+PackageVersion: 0.2.2
+InstallerType: nullsoft
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/Desktop-Tooling/multimux/releases/download/v0.2.2/multimux-0.2.2-windows-x64-setup.exe
+    InstallerSha256: F382C8F388345E86D9C7AF8F46D727139C94FEEC201351BFD2B81B41F85064D2
+
+ManifestType: installer
+ManifestVersion: 1.28.0

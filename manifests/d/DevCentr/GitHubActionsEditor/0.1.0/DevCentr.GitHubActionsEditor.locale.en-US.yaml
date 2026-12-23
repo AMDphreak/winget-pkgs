@@ -1,0 +1,14 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DevCentr.GitHubActionsEditor
+PackageVersion: 0.1.0
+PackageLocale: en-US
+Publisher: DevCentr
+PublisherUrl: https://github.com/dev-centr/github-actions-editor
+PackageName: GitHub Actions Editor
+PackageUrl: https://github.com/dev-centr/github-actions-editor
+License: MIT
+ShortDescription: Visual editor for GitHub Actions workflows.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
