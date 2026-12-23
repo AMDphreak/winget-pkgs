@@ -1,0 +1,14 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DevCentr.DevHome
+PackageVersion: 0.5.1
+PackageLocale: en-US
+Publisher: DevCentr
+PublisherUrl: https://github.com/dev-centr/devhome
+PackageName: DevCentr Home
+PackageUrl: https://github.com/dev-centr/devhome
+License: MIT
+ShortDescription: Development orchestration suite and ecosystem launcher.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

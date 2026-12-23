@@ -1,0 +1,13 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DevCentr.DevHome
+PackageVersion: 0.5.1
+InstallerType: nullsoft
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/dev-centr/devhome/releases/download/v0.5.1/DevHome-windows-x64-setup.exe
+    InstallerSha256: F8673D7EC0D455D8A586FC61C39B37B419070D6D68E0585C4CAF31EA6BDD89D5
+ManifestType: installer
+ManifestVersion: 1.28.0
