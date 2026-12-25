@@ -1,0 +1,25 @@
+# Created using winget-pkgs schema 1.28.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DevCentr.RepoDrive
+PackageVersion: 0.2.0
+PackageLocale: en-US
+Publisher: DevCentr
+PublisherUrl: https://github.com/dev-centr
+PublisherSupportUrl: https://github.com/dev-centr/repo-drive/issues
+PackageName: RepoDrive
+PackageUrl: https://github.com/dev-centr/repo-drive
+License: MIT
+LicenseUrl: https://github.com/dev-centr/repo-drive/blob/main/LICENSE
+ShortDescription: Virtual filesystem daemon and drive mounter for Git history, branches, worktrees, and forge repos.
+Description: RepoDrive mounts local Git repositories and remote forge facets into a canonical virtual folder schema (latest/, head/, history/{by-index,by-date,by-sha}/, branches/{local,remote}/, tags/, worktrees/, .repodrive/) via a PID-watched virtual filesystem daemon (repodrive-vfsd) with optional Windows ProjFS/WinFsp/FUSE projection.
+Tags:
+- git
+- virtual-filesystem
+- vfs
+- projfs
+- winfsp
+- developer-tools
+ReleaseNotesUrl: https://github.com/dev-centr/repo-drive/releases/tag/v0.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

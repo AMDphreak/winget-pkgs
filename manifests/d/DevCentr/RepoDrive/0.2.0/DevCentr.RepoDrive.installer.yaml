@@ -1,0 +1,23 @@
+# Created using winget-pkgs schema 1.28.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DevCentr.RepoDrive
+PackageVersion: 0.2.0
+InstallerLocale: en-US
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+Commands:
+- repodrive
+- repodrive-vfsd
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/dev-centr/repo-drive/releases/download/v0.2.0/RepoDrive-0.2.0-windows-x64-setup.exe
+  InstallerSha256: A218B38B454E4F35B9D0D6A0DBF5A6D2B95BB1BC3102A6A9AD8A7F9572DEA7F4
+  ProductCode: '{6B3F12A4-9D08-4F6C-A157-8C2E41D0F9B2}'
+ManifestType: installer
+ManifestVersion: 1.28.0
