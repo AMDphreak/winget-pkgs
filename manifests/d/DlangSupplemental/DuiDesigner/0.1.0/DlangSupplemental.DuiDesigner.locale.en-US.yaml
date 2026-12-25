@@ -1,0 +1,16 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DlangSupplemental.DuiDesigner
+PackageVersion: 0.1.0
+PackageLocale: en-US
+Publisher: dlang-supplemental
+PublisherUrl: https://github.com/dlang-supplemental
+PackageName: DUI Designer
+PackageUrl: https://github.com/dlang-supplemental/dui-designer
+License: BSL-1.0
+LicenseUrl: https://github.com/dlang-supplemental/dui-designer/blob/main/LICENSE
+ShortDescription: Craft-style visual UI designer for DUI (includes DUI Demo).
+Moniker: dui-designer
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

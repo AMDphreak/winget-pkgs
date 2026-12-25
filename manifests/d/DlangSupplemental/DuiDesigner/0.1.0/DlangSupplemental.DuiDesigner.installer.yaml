@@ -1,0 +1,13 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DlangSupplemental.DuiDesigner
+PackageVersion: 0.1.0
+InstallerType: nullsoft
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/dlang-supplemental/dui-designer/releases/download/v0.1.0/DuiDesigner-0.1.0-windows-x64-setup.exe
+    InstallerSha256: 7F52F98D25C0CF51D5CE2CEEE71204427A01EC1AB7E3275532D9E85D1E147061
+ManifestType: installer
+ManifestVersion: 1.28.0
