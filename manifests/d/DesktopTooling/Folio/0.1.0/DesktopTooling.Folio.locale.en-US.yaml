@@ -1,0 +1,25 @@
+# Created using winget-pkgs schema 1.28.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DesktopTooling.Folio
+PackageVersion: 0.1.0
+PackageLocale: en-US
+Publisher: Desktop-Tooling
+PublisherUrl: https://github.com/Desktop-Tooling
+PublisherSupportUrl: https://github.com/Desktop-Tooling/folio/issues
+PackageName: Folio
+PackageUrl: https://github.com/Desktop-Tooling/folio
+License: MIT
+LicenseUrl: https://github.com/Desktop-Tooling/folio/blob/main/LICENSE
+ShortDescription: Visual Typst document studio with direct page editing, split live preview, math palette, and generic version history.
+Description: Folio is a native retained-mode Typst 0.15 visual document studio built with D, dew/dui, typst-d, and repo-drive. It combines Page/Split/Source modes, direct on-page click-to-edit floating Source Lens with syntax-safe rollback, a searchable codex math symbol palette with deterministic LaTeX-to-Typst paste conversion, crash-isolated typst-worker rendering, and a VCS-agnostic history sidebar backed by repodrive-vfsd.
+Tags:
+- typst
+- typesetting
+- documents
+- pdf
+- latex
+- editor
+ReleaseNotesUrl: https://github.com/Desktop-Tooling/folio/releases/tag/v0.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
