@@ -1,0 +1,16 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: DlangSupplemental.DuiDemo
+PackageVersion: 0.6.2
+PackageLocale: en-US
+Publisher: dlang-supplemental
+PublisherUrl: https://github.com/dlang-supplemental
+PackageName: DUI Demo
+PackageUrl: https://github.com/dlang-supplemental/dui
+License: BSL-1.0
+LicenseUrl: https://github.com/dlang-supplemental/dui/blob/main/LICENSE
+ShortDescription: Official stock DUI component showcase and Craft-style interactive UI builder.
+Moniker: dui-demo
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

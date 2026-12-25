@@ -1,0 +1,13 @@
+# Created using winget-pkgs automation
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: DlangSupplemental.DuiDemo
+PackageVersion: 0.6.2
+InstallerType: nullsoft
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/dlang-supplemental/dui/releases/download/v0.6.2/DuiDemo-0.6.2-windows-x64-setup.exe
+    InstallerSha256: 583EC0F50D84CB4ECDE1EC6D044138E16592CD96E6E6DCE8A81801BF61BED0F6
+ManifestType: installer
+ManifestVersion: 1.28.0
